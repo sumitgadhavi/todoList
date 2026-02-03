@@ -1,0 +1,25 @@
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 30px;
+  background-color: #1e1e2f;
+}
+
+.logo {
+  color: #fff;
+}
+
+.nav-links{
+  margin-right: 48px;
+}
+.nav-links a {
+  margin-left: 20px;
+  color: #bbb;
+  text-decoration: none;
+}
+
+.nav-links a.active {
+  color: #ffd369;
+}
